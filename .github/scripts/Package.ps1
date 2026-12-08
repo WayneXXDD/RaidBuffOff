@@ -52,7 +52,6 @@ try {
         }
     } finally { $archive.Dispose() }
     [IO.File]::WriteAllText((Join-Path $output 'build-manifest.json'),(ConvertTo-Json -InputObject @($manifest) -Depth 20) + "`n",$utf8)
-    [IO.File]::WriteAllText((Join-Path $output 'README.md'),"Raid Buff Off stable distribution. Install through https://raw.githubusercontent.com/WayneXXDD/DalamudPlugins/main/pluginmaster.json . Source: https://github.com/WayneXXDD/RaidBuffOff . No plugin testing opt-in is required.",$utf8)
 } finally {
     $resolved = (Resolve-Path -LiteralPath $stage).ProviderPath
     $expected = [IO.Path]::GetFullPath($stage)
