@@ -18,7 +18,7 @@
   "IsTestingExclusive": false,
   "Changelog": "1.0.0.1: Fix oversized black tooltip flashes when hovering buff checkboxes. Measure and set tooltip dimensions before opening and wrap descriptions at a bounded width.",
   "IsHide": false,
-  "LastUpdate": 1793787587,
+  "LastUpdate": 1796761462,
   "DownloadLinkInstall": "https://raw.githubusercontent.com/WayneXXDD/RaidBuffOff/plugin-repo/plugins/RaidBuffOff/latest.zip",
   "DownloadLinkUpdate": "https://raw.githubusercontent.com/WayneXXDD/RaidBuffOff/plugin-repo/plugins/RaidBuffOff/latest.zip"
 }
