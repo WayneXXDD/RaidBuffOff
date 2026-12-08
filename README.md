@@ -1,1 +1,0 @@
-Raid Buff Off stable distribution. Install through https://raw.githubusercontent.com/WayneXXDD/DalamudPlugins/main/pluginmaster.json . Source: https://github.com/WayneXXDD/RaidBuffOff . No plugin testing opt-in is required.
